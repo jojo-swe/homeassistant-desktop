@@ -1,10 +1,10 @@
 version: 2
 updates:
-  # npm dependencies — monthly, devDependencies only to avoid breaking runtime
+  # npm dependencies — weekly, devDependencies only to avoid breaking runtime
   - package-ecosystem: npm
     directory: /
     schedule:
-      interval: monthly
+      interval: weekly
     allow:
       - dependency-type: development
     open-pull-requests-limit: 3
@@ -27,11 +27,11 @@ updates:
           - 'electron-builder'
           - '@electron/*'
 
-  # GitHub Actions — monthly
+  # GitHub Actions — weekly
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: monthly
+      interval: weekly
     labels:
       - dependencies
       - ci
