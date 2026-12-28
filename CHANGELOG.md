@@ -5,6 +5,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.1] - 2026-12-28
+
+### Security
+
+- Patched 27 Dependabot alerts by updating `vite` to 6.4.6 and `systeminformation` to 5.33.44, and
+  overriding transitive `tar` to 8.2.3, `cross-spawn` to 7.1.2, `semver` to 7.8.6, and `minimatch` to
+  11.0.28 (#16).
+
+### Changed
+
+- Dependabot checks now run on a weekly schedule (#15).
+
+### Documentation
+
+- Refreshed README screenshots for the v2 UI (#14).
+- Added hobby-fork status and disclaimer to the README (#13).
+
 ## [2.0.0] - 2026-10-25
 
 First stable release of the 2.x "Liquid Glass" line. It includes everything from
