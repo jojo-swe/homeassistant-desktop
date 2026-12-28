@@ -175,7 +175,7 @@ npm run build
 | electron-updater   | 6                      |
 | Renderer framework | Svelte 5               |
 | Build tool         | electron-vite 3        |
-| Unit tests         | Vitest (389 tests)     |
+| Unit tests         | Vitest (413 tests)     |
 | E2E tests          | Playwright (31 tests)  |
 | Linter             | ESLint 9 (flat config) |
 | Formatter          | Prettier 3             |
@@ -183,9 +183,18 @@ npm run build
 
 ## 🗺️ Roadmap
 
-### v2.0.0 (Current — September 2026)
+### v2.0.1 (Current — December 2026)
 
-First stable release of the 2.x line. See [CHANGELOG.md](./CHANGELOG.md#200---2026-09-28) for details.
+Security and maintenance release. See [CHANGELOG.md](./CHANGELOG.md#201---2026-12-28) for details.
+
+- ✅ Patched 27 Dependabot security alerts (`vite`, `tar`, `systeminformation`, `cross-spawn`, `semver`, `minimatch`)
+- ✅ Dependabot checks run on a weekly schedule
+- ✅ Refreshed README screenshots for the v2 UI
+- ✅ Added hobby-fork status and disclaimer to the README
+
+### v2.0.0 (October 2026)
+
+First stable release of the 2.x line. See [CHANGELOG.md](./CHANGELOG.md#200---2026-10-25) for details.
 
 - ✅ Home Assistant loads on startup for configured users (IPC startup race fixed)
 - ✅ IPC sender validation: remote pages can no longer read the access token or change settings
